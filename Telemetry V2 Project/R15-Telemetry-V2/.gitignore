@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*_dash.mp4
+*.MP4
+dash_lag.txt
